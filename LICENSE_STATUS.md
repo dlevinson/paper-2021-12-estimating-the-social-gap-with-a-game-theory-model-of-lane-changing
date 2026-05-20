@@ -1,6 +1,6 @@
 # License Status: Estimating The Social Gap With A Game Theory Model Of Lane Changing
 
-Generated: 2026-05-20 14:46:37 AEST
+Generated: 2026-05-20 15:23:47 AEST
 
 Recorded license/access note from the verified audit row: NASS-CDS public-source data; data.gov records license us-pd. Author-created code/results need repository-level license wording before upload.
 
