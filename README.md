@@ -1,5 +1,9 @@
 # Estimating The Social Gap With A Game Theory Model Of Lane Changing
 
+## Contribution
+
+This paper formulates discretionary lane changing as a game that trades travel-time gains against collision risk for interacting drivers. Calibrated with crash and trajectory data, it identifies a gap between individually preferred and socially desirable maneuvers and translates that gap into guidance for policy and autonomous-vehicle control.
+
 ## Bibliographic Information
 
 - Row ID: `paper-2021-12`
