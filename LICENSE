@@ -1,0 +1,46 @@
+Repository License And Provenance Boundary
+
+Copyright (c) 2021-2026 Ang Ji, David M. Levinson, and repository
+contributors
+
+This repository is a lightweight pointer and documentation package. The
+license below applies only to materials that the paper authors or repository
+maintainers have rights to license, and it does not relicense publication
+PDFs, NHTSA/NASS-CDS source records, NGSIM trajectory data, the separate
+shared source repository, source workbooks, runtime structures, or third-party
+materials.
+
+## Creative Commons Attribution 4.0 International
+
+Author-created repository documentation, package metadata, relocation notes,
+manifests, shared-source pointer notes, and rights-cleared derived package
+metadata in this per-paper repository are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0):
+
+https://creativecommons.org/licenses/by/4.0/
+
+## Materials Not Relicensed
+
+This repository license does not apply to:
+
+- The publication PDF under `paper/`, which retains its publication,
+  publisher, repository, or manuscript terms.
+- NHTSA NASS/CDS 2005 raw source records, SAS files, generated CSV sidecars,
+  format catalogs, public-agency source files, and related agency-maintained
+  source materials.
+- NGSIM US-101 trajectory records and related public-source materials, which
+  are documented as external dependencies and are not duplicated here.
+- The separate shared source repository at
+  `_shared_sources/lane-changing-social-gap-game-theory-2021/`, including its
+  MATLAB, R, workbook, image, SAS, CSV, manifest, dictionary, and Git
+  LFS-managed assets.
+- MATLAB, R, SAS, Microsoft Excel, LibreOffice, OpenXML, CSV, or other
+  vendor/runtime/file-format structures and application metadata.
+- Excluded source folders, later-found raw trajectory/modeling files, cited
+  references, and other third-party or externally controlled materials.
+
+## Software Boundary
+
+No executable software, scripts, notebooks, MATLAB files, R files, model
+source code, or paper-specific runtime code are staged in this per-paper
+repository. This root license therefore grants no separate software license.
