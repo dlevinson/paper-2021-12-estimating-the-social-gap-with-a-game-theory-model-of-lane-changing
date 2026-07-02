@@ -1,13 +1,13 @@
 # License Status: Estimating The Social Gap With A Game Theory Model Of Lane Changing
 
-Generated: 2026-05-21 20:19:00 AEST
+Generated: 2026-07-02 12:42:58 AEST
 
-Recorded license/access note from the verified audit row: NASS-CDS public-source data; data.gov records license us-pd. Author-created code/results need repository-level license wording before upload.
+Recorded license/access note from the verified audit row: NASS-CDS public-source data; data.gov records license us-pd. Author-created code/results are in the separate shared source package and are not relicensed by this per-paper pointer repository.
 
-Before public GitHub upload, add an explicit license for author-created code/data or mark the package as citation/provenance-only. Do not license third-party raw data or publisher PDFs.
+Root license status: `LICENSE` is now the operative repository license and provenance boundary for the rights-cleared per-paper pointer package.
 
 ## Practical Rule
 
-- Author-created code can receive an explicit software license only after finality/provenance is confirmed.
-- Author-created data/derived tables can receive an explicit data/documentation license only after source rights are clear.
-- Third-party raw data and publisher PDFs are not relicensed here.
+- CC BY 4.0 applies only to author-created repository documentation, package metadata, relocation notes, manifests, shared-source pointer notes, and rights-cleared derived package metadata in this per-paper repository.
+- No MIT software license is asserted here because no executable MATLAB, R, SAS, notebook, model source, or paper-specific runtime code is staged in this per-paper repository.
+- NHTSA/NASS-CDS 2005 source records, generated NASS/CDS CSV sidecars, NGSIM US-101 trajectory data, the separate shared source repository and its MATLAB/R/workbook/SAS/CSV/image assets, publisher PDFs, runtime/file-format structures, and third-party assets are not relicensed here.

@@ -29,6 +29,7 @@ The paper estimates the power-ratio parameter from two-vehicle crash injury data
 
 ## Included Local Reference
 
+- `LICENSE` records the operative reuse boundary for this per-paper pointer package.
 - `paper/` contains the local paper PDF currently available in the package.
 - `code/legacy/shared_sources/lane-changing-social-gap-game-theory-2021.md` points to the canonical shared source package.
 
@@ -48,21 +49,29 @@ The raw NGSIM US-101 trajectory files are public external source data; the packa
 
 Use `PACKAGE_MANIFEST.csv` as the upload checklist.
 
-- Include from this folder: `README.md`, manifest sidecars, and `code/legacy/shared_sources/lane-changing-social-gap-game-theory-2021.md`.
+- Include from this folder: `LICENSE`, `README.md`, manifest sidecars, and `code/legacy/shared_sources/lane-changing-social-gap-game-theory-2021.md`.
 - Exclude from public upload unless rights are explicitly cleared: everything under `paper/` (publisher-controlled reference copy).
 - Keep code/data provenance anchored to `../../../_shared_sources/lane-changing-social-gap-game-theory-2021` so this paper folder stays lightweight and non-duplicative.
 
+## License And Provenance Boundary
+
+The root `LICENSE` is an operative CC BY 4.0 reuse notice for rights-cleared author-created repository documentation, package metadata, relocation notes, manifests, shared-source pointer notes, and derived package metadata in this per-paper repository.
+
+No MIT software license is asserted here because no executable MATLAB, R, SAS, notebook, model source, or paper-specific runtime code is staged in this per-paper repository. The author-supplied MATLAB/R/workbook code/results and NASS/CDS source materials live in the separate shared source repository at `../../../_shared_sources/lane-changing-social-gap-game-theory-2021` and require their own repository-level boundary if that shared source is published.
+
+The per-paper root license does not relicense the publication PDF, NHTSA/NASS-CDS 2005 source records, generated NASS/CDS CSV sidecars, NGSIM US-101 trajectory data, the separate shared source repository, vendor/runtime/file-format structures, excluded source materials, or other third-party assets.
+
 ## Remaining Upload Mechanics
 
-No active data-hunt request remains for CIREN/NASS-CDS. Before GitHub upload, confirm repository-level license wording for author-created code/results and apply Git LFS patterns for binary workbook/SAS/catalog/image files if desired.
+No active data-hunt request remains for CIREN/NASS-CDS. The per-paper pointer repository now has an operative license boundary; the separate shared source package still needs its own code/data license boundary and optional Git LFS review if it is published directly.
 
 <!-- package-hardening-status:start -->
 ## Package Hardening Status
 
-Generated: 2026-05-21 20:19:00 AEST
+Generated: 2026-07-02 12:42:58 AEST
 
 - Pipeline: `UPLOADED`
-- Sidecars added/updated: `PACKAGE_STATUS.md`, `PACKAGE_MANIFEST.csv`, `LICENSE_STATUS.md`.
+- Sidecars added/updated: `LICENSE`, `PACKAGE_STATUS.md`, `PACKAGE_MANIFEST.csv`, `LICENSE_STATUS.md`.
 - Paper reference copies are for local audit convenience and are not public-upload assets without rights review.
 - Final GitHub upload should use the manifest include statuses and the license-status note.
 <!-- package-hardening-status:end -->

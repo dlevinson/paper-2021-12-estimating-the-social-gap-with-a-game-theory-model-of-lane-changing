@@ -1,6 +1,6 @@
 # Package Status: Estimating The Social Gap With A Game Theory Model Of Lane Changing
 
-Generated: 2026-05-21 20:19:00 AEST
+Generated: 2026-07-02 12:42:58 AEST
 
 ## Audit State
 
@@ -15,7 +15,7 @@ Generated: 2026-05-21 20:19:00 AEST
 
 ## Package Checks
 
-- Files in manifest: 9
+- Files in manifest: 10
 - Paper reference files: 2
 - Code candidates: 0
 - Data candidates: 0
@@ -26,4 +26,5 @@ Generated: 2026-05-21 20:19:00 AEST
 
 - Use `PACKAGE_MANIFEST.csv` as the upload checklist.
 - Treat files under `paper/` as local reference copies unless rights review explicitly clears them.
-- Confirm finality and license before repository creation.
+- Use the root `LICENSE` as the operative repository reuse boundary for rights-cleared documentation, metadata, manifests, and shared-source pointer notes in this per-paper repository.
+- Do not treat the root license as applying to NHTSA/NASS-CDS 2005 source records, NGSIM US-101 trajectory data, the separate shared source repository, publication PDFs, source workbooks, or other third-party materials.
